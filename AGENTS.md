@@ -1,0 +1,12 @@
+# AGENTS.md — pravila rada
+
+## Obavezno pravilo: privatnost, SEO, AEO i GEO
+
+- Privatnost korisnika ima prednost nad marketingom i vidljivošću u Google, Bing, ChatGPT, Gemini i drugim pretraživačima.
+- Indeksiranje je dozvoljeno samo za eksplicitno odobrene javne marketinške stranice, javne poslovne profile/kataloge namenjene promociji i demonstracije sa fiktivnim ili izričito odobrenim podacima. Nove rute su neindeksabilne po podrazumevanom pravilu dok se ne klasifikuju kao javne.
+- Stvarne digitalne vizitkarte (uključujući poslovne profile zaposlenih), privatne pozivnice i liste gostiju, zakazani termini i podaci o klijentima, privatne povratne informacije, administracija, korisnički paneli i drugi privatni ili deljeni samo putem linka sadržaji ne smeju se indeksirati niti koristiti za AI/SEO promociju. Javni profil biznisa nije isto što i privatni profil osobe.
+- Privatne rute izostaviti iz sitemap-a, javnih direktorijuma, marketinških internih linkova i strukturiranih podataka. Na HTML odgovorima postaviti `noindex, nofollow, nosnippet, noimageindex` kroz robots meta i/ili HTTP `X-Robots-Tag`; odgovarajući HTTP header koristiti i za privatne ne-HTML resurse. Ne oslanjati se samo na robots.txt: blokiranje crawl-a može sprečiti da pretraživač očita noindex.
+- Noindex nije autentikacija niti garancija privatnosti. Za poverljive podatke koristiti server-side autorizaciju, odgovarajuće RLS/ACL i po potrebi opozive linkove ili tokene. Ne izlagati podatke kroz javne API-je, metapodatke, analitiku ili javne medijske resurse. Ne slati privatne podatke eksternim AI servisima radi optimizacije.
+- Sačuvati postojeće NFC/QR linkove i nameravani pristup primaoca linka; ne uvoditi login, menjati URL-ove, masovno preusmeravati ili deaktivirati stare sisteme bez odobrenog plana i provere kompatibilnosti. Isto pravilo važi i za Wix/legacy dok su aktivni.
+- Pri svakoj SEO/AI izmeni proveriti javni sitemap, stvarne HTTP headere/meta tagove, mogućnost pristupa bez autorizacije gde je ona potrebna, funkcionalnost postojećih linkova i da odobrene marketinške stranice ostaju indeksabilne. Ako je privatni URL već indeksiran, proveriti uklanjanje kroz odgovarajuće webmaster alate i trajno rešiti uzrok. Koristiti sintetičke testne profile i ne objavljivati stvarne podatke u izveštajima.
+- Zabeležiti promene i konkretne rezultate provera. Commit ili sačuvano SEO podešavanje nije dokaz da je zaštita aktivna u produkciji.
